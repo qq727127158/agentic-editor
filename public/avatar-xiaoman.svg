@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="林小满头像">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a2140"/>
+      <stop offset="1" stop-color="#141019"/>
+    </linearGradient>
+    <linearGradient id="hoodie" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#443a63"/>
+      <stop offset="1" stop-color="#2c2440"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a2f45"/>
+      <stop offset="1" stop-color="#241c2c"/>
+    </linearGradient>
+    <radialGradient id="skin" cx="0.45" cy="0.35" r="0.8">
+      <stop offset="0" stop-color="#ffe4d0"/>
+      <stop offset="1" stop-color="#f0c9b1"/>
+    </radialGradient>
+    <clipPath id="round"><circle cx="100" cy="100" r="100"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="200" height="200" fill="url(#bg)"/>
+    <circle cx="152" cy="40" r="46" fill="#ffb86b" opacity="0.10"/>
+    <circle cx="44" cy="150" r="52" fill="#7c5cff" opacity="0.12"/>
+
+    <!-- 肩膀 / 卫衣 -->
+    <path d="M30 200 C34 160 62 146 100 146 C138 146 166 160 170 200 Z" fill="url(#hoodie)"/>
+    <path d="M82 148 L100 170 L118 148 L112 200 L88 200 Z" fill="#241c34"/>
+    <path d="M30 200 C34 160 62 146 100 146" fill="none" stroke="#8f73ff" stroke-opacity="0.35" stroke-width="2"/>
+
+    <!-- 脖子 -->
+    <path d="M88 124 h24 v20 q-12 9 -24 0 Z" fill="#e7bfa8"/>
+
+    <!-- 后发 -->
+    <path d="M56 96 C52 58 74 40 100 40 C126 40 148 58 144 96 L146 132 C138 128 132 116 130 104 L70 104 C68 116 62 128 54 132 Z" fill="url(#hair)"/>
+
+    <!-- 脸 -->
+    <path d="M70 84 C70 64 84 54 100 54 C116 54 130 64 130 84 L130 100 C130 118 116 130 100 130 C84 130 70 118 70 100 Z" fill="url(#skin)"/>
+
+    <!-- 刘海 -->
+    <path d="M68 86 C68 60 84 48 100 48 C118 48 132 60 132 84 C126 78 122 72 118 68 C112 78 104 82 96 82 C88 82 80 78 74 72 C72 78 70 82 68 86 Z" fill="url(#hair)"/>
+    <path d="M74 72 C80 80 90 84 100 84 C110 84 118 78 122 70" fill="none" stroke="#4a3d58" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+
+    <!-- 眉毛 -->
+    <path d="M82 88 q6 -4 12 -1" fill="none" stroke="#5b4a63" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M106 87 q6 -3 12 1" fill="none" stroke="#5b4a63" stroke-width="2.4" stroke-linecap="round"/>
+
+    <!-- 眼睛 -->
+    <ellipse cx="88" cy="97" rx="5.4" ry="6.6" fill="#2a1f2e"/>
+    <ellipse cx="112" cy="97" rx="5.4" ry="6.6" fill="#2a1f2e"/>
+    <circle cx="86" cy="95" r="2" fill="#fff8ef"/>
+    <circle cx="110" cy="95" r="2" fill="#fff8ef"/>
+    <circle cx="90" cy="100" r="1.1" fill="#ffb86b" opacity="0.9"/>
+    <circle cx="114" cy="100" r="1.1" fill="#ffb86b" opacity="0.9"/>
+
+    <!-- 鼻子 / 嘴 / 腮红 -->
+    <path d="M100 102 q2 5 -1 7" fill="none" stroke="#d9a98f" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M94 116 q6 5 12 0" fill="none" stroke="#b96a6a" stroke-width="2.2" stroke-linecap="round"/>
+    <ellipse cx="78" cy="107" rx="7" ry="4" fill="#ff9d9d" opacity="0.28"/>
+    <ellipse cx="122" cy="107" rx="7" ry="4" fill="#ff9d9d" opacity="0.28"/>
+
+    <!-- 耳机 -->
+    <path d="M62 86 C60 58 78 40 100 40 C122 40 140 58 138 86" fill="none" stroke="#ffb86b" stroke-width="7" stroke-linecap="round"/>
+    <rect x="52" y="82" width="16" height="28" rx="8" fill="#ffb86b"/>
+    <rect x="132" y="82" width="16" height="28" rx="8" fill="#ffb86b"/>
+    <rect x="55" y="86" width="10" height="20" rx="5" fill="#2c2440"/>
+    <rect x="135" y="86" width="10" height="20" rx="5" fill="#2c2440"/>
+    <path d="M58 110 C64 122 74 128 82 130" fill="none" stroke="#ffb86b" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="83" cy="130" r="3.4" fill="#ffb86b"/>
+
+    <!-- 屏幕反光 -->
+    <path d="M128 62 C138 74 140 92 136 108" fill="none" stroke="#9d8cff" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+  </g>
+</svg>

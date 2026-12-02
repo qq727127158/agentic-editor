@@ -1,0 +1,28 @@
+{
+  "name": "agentic-editor",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 4325 -H 127.0.0.1",
+    "build": "next build",
+    "start": "next start -p 4325 -H 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "reset": "node scripts/reset.mjs",
+    "seed:demo": "node scripts/seed-demo.mjs",
+    "test": "node --experimental-strip-types --test tests/patch.test.ts",
+    "record": "node scripts/record-demo.mjs"
+  },
+  "dependencies": {
+    "next": "15.5.29",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^19.0.2",
+    "@types/react-dom": "^19.0.2",
+    "@types/three": "^0.170.0",
+    "typescript": "^5.7.2"
+  }
+}
